@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #150303;
+  --color-secondary: #fb0000;
+  --color-icon: rgba(255, 255, 255, 0.06);
+  --font-chivo: "Chivo", sans-serif;
+  --font-open-sans: "Open Sans", sans-serif;
+}
+
+#root {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
